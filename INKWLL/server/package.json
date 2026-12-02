@@ -1,0 +1,20 @@
+{
+  "name": "inkwell-server",
+  "version": "1.0.0",
+  "description": "InkWell Hono + Mongoose + Gemini API backend",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.7",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.7",
+    "hono": "^4.6.14",
+    "mongoose": "^8.9.2",
+    "zod": "^3.24.1"
+  }
+}
